@@ -1,0 +1,96 @@
+main {
+  width: 100%;
+  max-width: 1200px;
+  padding: 40px 20px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: 40px;
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.intro {
+  text-align: center;
+  font-size: 18px;
+  color: #333;
+  max-width: 750px;
+  margin: 0 auto 40px auto;
+}
+
+.contenedor-lugares {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  width: 100%;
+  padding: 20px;
+}
+
+.lugar {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lugar:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+}
+
+.lugar img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.info-lugar {
+  padding: 20px;
+  text-align: center;
+}
+
+.info-lugar h3 {
+  font-size: 24px;
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.info-lugar p {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+#cta-boton {
+  background-color: #003366;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#cta-boton:hover {
+  background-color: #004a99;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 32px;
+  }
+
+  .intro {
+    font-size: 16px;
+    padding: 0 10px;
+  }
+
+  .lugar img {
+    height: 170px;
+  }
+}

@@ -1,0 +1,217 @@
+
+body {
+  margin: 0;
+  font-family: "TASA Orbiter", sans-serif;
+  background: linear-gradient(to bottom right, #ffffff, #e6f3ff);
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+#portada {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background-image: url("fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+
+#portada::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 51, 102, 0.5);
+  z-index: 1;
+}
+
+#portada .contenido-portada {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 20px;
+}
+
+#portada h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #ffcc00; 
+}
+
+#portada h2 {
+  font-size: 28px;
+  color: #ffffff; 
+  margin-bottom: 10px;
+}
+
+#portada_quibdo {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background-image: url("seccion_sanpacho.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+#portada_cartagena {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background-image: url("cartagenaa.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+#portada_medellin {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background-image: url("medellin1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+#portada_barranquilla {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background-image: url("Barranquilla.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+#portada_pasto {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background-image: url("pastooo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+
+.imagen-pequeña {
+  width: 100px;   
+  height: auto;   
+  display: block;
+  margin: 0 auto;   
+}
+
+
+#cta-boton {
+  background-color: #003366; 
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 30px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#cta-boton:hover {
+  background-color: #004c99;
+}
+
+
+#motivos {
+  background-color: #f0fff4; 
+  width: 100%;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+#motivos h2 {
+  color: #003366;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+#motivos span {
+  color: #003366; /
+}
+
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  width: 260px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-8px);
+}
+
+.tarjeta h3 {
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.tarjeta p {
+  font-size: 16px;
+  color: #000000;
+}
+
+
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+  margin-top: 40px;
+}
+

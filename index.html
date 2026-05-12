@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colombia en Fiesta</title>
+  <link rel="shortcut icon" href="logo.jpg" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400..800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="navegacion.css">
+  <link rel="stylesheet" href="general.css">
+
+  
+</head>
+<body>
+
+  
+  <nav>
+    <div id="seccion-logo">
+      <img src="logo.jpg" alt="Logo de Colombia en Fiesta" />
+      <span>Colombia en Fiesta</span>
+    </div>
+    <div id="seccion-navegacion">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+<li><a href="lugares_disponibles.html">Lugares disponibles</a></li>
+<li><a href="que_es_colombia.html">¿Qué es Colombia en Fiesta?</a></li>
+<li><a href="contactos.html">Contactos</a></li>
+
+      </ul> 
+    </div>
+  </nav>
+
+  
+  <section id="portada">
+    <div class="overlay"></div>
+    <div class="contenido-portada">
+      <h1>Explora las fiestas más fascinantes de Colombia</h1>
+      <h2>¡Únete a Colombia en Fiesta!</h2>
+      <p>Descubre nuevas aventuras, música y tradiciones inolvidables en cada rincón del país.</p>
+      <button id="cta-boton" onclick="window.location.href='lugares_disponibles.html'">
+          Comienza Ahora
+      </button>
+
+    </div>
+  </section>
+
+  
+  <section id="motivos">
+    <h2>¿Por qué elegir <span>Colombia en Fiesta</span>?</h2>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <h3>Guías Locales</h3>
+        <p>Conecta con expertos locales que te mostrarán la esencia de cada celebración.</p>
+      </div>
+       
+      <div class="tarjeta">
+        <h3>Fácil de Usar</h3>
+        <p>Interfaz intuitiva diseñada para que tu experiencia sea perfecta y divertida.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Destinos Únicos</h3>
+        <p>Descubre fiestas regionales que no encontrarás en ninguna otra parte.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Experiencias Auténticas</h3>
+        <p>Vive las tradiciones como un verdadero habitante local de cada región.</p>
+      </div>
+    </div>
+  </section>
+  
+   <section id="motivos">
+    <h2>Estadisticas de <span>fiestas en colombia</span></h2>
+     <canvas id="myChart"  width="400" height="200"></canvas>
+  </section>
+
+  <section>
+
+     <script>
+        const ctx = document.getElementById('myChart');
+        let datos = [
+  {
+    "Municipio": "Villavicencio",
+    "Nombre del evento o festividad": "festival del joropo",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "decreto",
+    "Numero del acto administrativo": 180,
+    "Fecha del acto administrativo": "16/01/2023",
+    "Descripcion": "festival folclorico",
+    "Fecha de inicio del evento y/o festividad": "16/01/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Lejanias",
+    "Nombre del evento o festividad": "xxvii festival de colonias y rio guamal meta",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 31,
+    "Fecha del acto administrativo": "10/12/2021",
+    "Descripcion": "festivales turistico y cultural con eventos deportivos culturales y gastronomicos que permiten dinamizar el turismo y la economia local.",
+    "Fecha de inicio del evento y/o festividad": "05/01/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Lejanias",
+    "Nombre del evento o festividad": "festival fruticola del llano y del cafe",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 680,
+    "Fecha del acto administrativo": "29/04/2009",
+    "Descripcion": "ferias y fiesta denominadas festival fruticola del llano y del cafe",
+    "Fecha de inicio del evento y/o festividad": "13/10/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Guamal",
+    "Nombre del evento o festividad": "festival de colonias y rio",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 31,
+    "Fecha del acto administrativo": "10/12/2021",
+    "Descripcion": "festival de colonias y rio",
+    "Fecha de inicio del evento y/o festividad": "04/01/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Guamal",
+    "Nombre del evento o festividad": "feria de emprendimiento",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 21,
+    "Fecha del acto administrativo": "10/12/2020",
+    "Descripcion": "feria de emprendimiento",
+    "Fecha de inicio del evento y/o festividad": "15/04/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Guamal",
+    "Nombre del evento o festividad": "feria de turismo",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 32,
+    "Fecha del acto administrativo": "16/12/2021",
+    "Descripcion": "feria de turismo",
+    "Fecha de inicio del evento y/o festividad": "07/10/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Macarena",
+    "Nombre del evento o festividad": "festival de musica llanera flor de la velloussea",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 12,
+    "Fecha del acto administrativo": "13/05/2005",
+    "Descripcion": "festival de musica llanera flor de la velloussea",
+    "Fecha de inicio del evento y/o festividad": "18/11/2005",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Castilla la nueva",
+    "Nombre del evento o festividad": "festival de tradiciones campesinas y la cultura llanera - festival de verano y la cultura llanera san lorenzo",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 13,
+    "Fecha del acto administrativo": "04/05/2016",
+    "Descripcion": "eventos de caracter cultural turisticos  agropecuarios y deportivos.",
+    "Fecha de inicio del evento y/o festividad": "16/06/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Acacias",
+    "Nombre del evento o festividad": "festival folclorico y reinado ddel bufalo - dinamarca",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 1,
+    "Fecha del acto administrativo": "18/02/2005",
+    "Descripcion": "festival folclorico y del bufalo en la inspeccion de dinamarca municipio de acacias",
+    "Fecha de inicio del evento y/o festividad": "25/08/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Acacias",
+    "Nombre del evento o festividad": "festival del retorno y torneo nacional de musica llanera",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 52,
+    "Fecha del acto administrativo": "05/12/1988",
+    "Descripcion": "festival del retorno y el torneo nacional de musica llanera",
+    "Fecha de inicio del evento y/o festividad": "20/10/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Acacias",
+    "Nombre del evento o festividad": "encuentro interinstitucional de teatro de la institucion educativa veite de julio",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 176,
+    "Fecha del acto administrativo": "19/10/2011",
+    "Descripcion": "encuentro interinstitucional de teatro de la institucion educativa veite de julio",
+    "Fecha de inicio del evento y/o festividad": "13/11/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Acacias",
+    "Nombre del evento o festividad": "festival en honor a san isidro labrador y reinado de la palma de aceite  en el centro poblado de san isidro de chichimene",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 404,
+    "Fecha del acto administrativo": "16/08/2016",
+    "Descripcion": "festiva en honor a san isidro labrador y reinado de la palma de aceite  en el centro poblado de san isidro de chichimene",
+    "Fecha de inicio del evento y/o festividad": "17/11/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Acacias",
+    "Nombre del evento o festividad": "la joropera colper",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 42,
+    "Fecha del acto administrativo": "25/11/2008",
+    "Descripcion": "joropera colper",
+    "Fecha de inicio del evento y/o festividad": "24/08/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Dorado",
+    "Nombre del evento o festividad": "ferias y fiestas del san pedro  en la inspeccion de san isidro del ariari",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 16,
+    "Fecha del acto administrativo": "31/05/2011",
+    "Descripcion": "se desarrollan actividades culturales orientadas a la expresion y difusion de la cultura doradina",
+    "Fecha de inicio del evento y/o festividad": "30/06/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Dorado",
+    "Nombre del evento o festividad": "festival agrocultural el cafe la excelencia de nuestra tierra",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 23,
+    "Fecha del acto administrativo": "22/11/2012",
+    "Descripcion": "presentracion de manifestaciones culturales",
+    "Fecha de inicio del evento y/o festividad": "07/12/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "San carlos de guaroa",
+    "Nombre del evento o festividad": "festival del corozo y el moriche",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 885,
+    "Fecha del acto administrativo": "09/10/2015",
+    "Descripcion": "se inicia con alborada musical  concurso de baile de joropo por la principales calles  concurso de voces  artistas locales  tarde de toros coleados y amenizacion de artistas llaneros invitados y orquestas.",
+    "Fecha de inicio del evento y/o festividad": "30/06/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "San carlos de guaroa",
+    "Nombre del evento o festividad": "festival de la palma y la guaratara",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 12,
+    "Fecha del acto administrativo": "27/05/2002",
+    "Descripcion": "el evento se inicia con alborada musical  concursos de voces  encuentro de danzas nacional y llanera  cabalgata  motocross  amenizacion de artistas llaneros invitados  verbena popular  tarde de toros coleados.",
+    "Fecha de inicio del evento y/o festividad": "10/11/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Barranca de upia",
+    "Nombre del evento o festividad": "feria agroindustrial y artesanal y reinado internacional de la palma",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": "1,059",
+    "Fecha del acto administrativo": "27/02/2020",
+    "Descripcion": "es un evento folclorico y cultural donde se promueven las expresiones artisticas  simpatia  belleza y  talentos de nuestro folclor llanero.",
+    "Fecha de inicio del evento y/o festividad": "18/03/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Barranca de upia",
+    "Nombre del evento o festividad": "festival de turismo rio y playa las termales de guaicaramo",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": "1,059",
+    "Fecha del acto administrativo": "04/02/2020",
+    "Descripcion": "evento cultural  folclorico y artistico   en este certamen se lleva acabo concursos de musica llanera   reinado internacional de la palma y el joropodromo  joropeando por barranca que consiste en mostrar la danza llanera autoctona y evolutiva  por las principales calles de nuestro municipio.",
+    "Fecha de inicio del evento y/o festividad": "03/11/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Uribe",
+    "Nombre del evento o festividad": "festival de la paz y la confraternidad uribense",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 12,
+    "Fecha del acto administrativo": "18/08/2006",
+    "Descripcion": "ferias y fiestas del municipio de uribe",
+    "Fecha de inicio del evento y/o festividad": "24/11/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Restrepo",
+    "Nombre del evento o festividad": "semana santa en restrepo \"un acto de fe",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "restrepo se destaca en el departamento por su religiosidad  por lo tanto se realizan actividades culturales como danza  musica  exposicion de arte todo enmarcado en lo religioso y tardes de dulces.",
+    "Fecha de inicio del evento y/o festividad": "02/04/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Restrepo",
+    "Nombre del evento o festividad": "encuentro regional de musica campesina \"juanito herrera",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 2,
+    "Fecha del acto administrativo": "25/02/2021",
+    "Descripcion": "con el objetivo de preservar el patrimonio cultural de la musica campesina  niños  jovenes y adultos participan en grupos donde el instrumento mayor es la guitarra.",
+    "Fecha de inicio del evento y/o festividad": "02/06/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Restrepo",
+    "Nombre del evento o festividad": "feria expoterneros  feria equina  vaqueria renacer llanero  festival del pan de arroz \"restrepo me sabe a pan de arroz",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 15,
+    "Fecha del acto administrativo": "30/08/2019",
+    "Descripcion": "exposicion de terneros  caballos  trabajo de llano y amasijos -pan de arroz-",
+    "Fecha de inicio del evento y/o festividad": "17/08/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Restrepo",
+    "Nombre del evento o festividad": "carnaval y desfile de muñecos de año viejo",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "se organizan grupos para realizar muñecos de año viejo  donde se representan personajes que hayan tenido impacto durante el año  existen varias categorias.",
+    "Fecha de inicio del evento y/o festividad": "31/12/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Dorado",
+    "Nombre del evento o festividad": "festival agroindustrial  cultural y turistico",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "reune componentes culturales  gastronomicos y tuiristicos y sirve de vitrina para dar a conocer toda nuestra produccion agroindustrial a propios y visitantes y vienen acompañadas en presentaciones artisiticas de componentes musicales de talla local  regional  nacional e internacional... \" obsevacion\" : este evento  se encuentra en proceso a definir.",
+    "Fecha de inicio del evento y/o festividad": "24/11/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Cabuyaro",
+    "Nombre del evento o festividad": "festival de verano rio y playa",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 123,
+    "Fecha del acto administrativo": "08/07/2008",
+    "Descripcion": "festival cultural turistico y deportivo que se realiza en las playas del rio meta",
+    "Fecha de inicio del evento y/o festividad": "24/02/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Cabuyaro",
+    "Nombre del evento o festividad": "festival y reinado regional del platano de oro",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 7,
+    "Fecha del acto administrativo": "10/09/2021",
+    "Descripcion": "reactivacion de la economia  mediante la exaltacion del cultivo y manejo de la produccion de platano.",
+    "Fecha de inicio del evento y/o festividad": "10/09/2021",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Cabuyaro",
+    "Nombre del evento o festividad": "festival y reinado regional de la plama de oro en la vereda el yarico  municipio de cabuyaro meta",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 10,
+    "Fecha del acto administrativo": "25/08/2022",
+    "Descripcion": "impulsar el fomento  desarrollo y promocion del turismo y economia regional en el cultivo y la produccion de la palma en el municipio de cabuyaro.",
+    "Fecha de inicio del evento y/o festividad": "17/12/2022",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Mesetas",
+    "Nombre del evento o festividad": "festival folclorico y turistico la meseta de oro",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 11,
+    "Fecha del acto administrativo": "28/05/2007",
+    "Descripcion": "festival turìstico y cultural que busca resaltar los valores folcloricos y culturales de nuestro municipio  generando un espacio para la participacion  difusion y proyeccion artistica y cultural  y una mayor identidad tendiente a promover el turismo ecosostenible",
+    "Fecha de inicio del evento y/o festividad": "30/06/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Restrepo",
+    "Nombre del evento o festividad": "encuentro departamental de casas de cultura \"rigoberto vinasco",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 16,
+    "Fecha del acto administrativo": "30/08/2019",
+    "Descripcion": "los alumnos de las diferentes casas de cultura del departamento y otros departamentos participan en todas las modalidades del folclor regional  en categorias de acuerdo a su edad.",
+    "Fecha de inicio del evento y/o festividad": "21/09/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Restrepo",
+    "Nombre del evento o festividad": "musical \"un sueño llamado navidad",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "montaje realizado con todas las modalidades y categorias de los procesos de formacion del instituto  se realiza como cierre de las actividades.",
+    "Fecha de inicio del evento y/o festividad": "16/12/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Restrepo",
+    "Nombre del evento o festividad": "viva colombia",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "se realiza para conmemorar el dia internacional de la danza  se participa con los alumnos de las modalidades de danza y se invita a municipios.",
+    "Fecha de inicio del evento y/o festividad": "29/04/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Puerto lleras",
+    "Nombre del evento o festividad": "festival de verano \"la perla del ariari\" puerto lleras - meta",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 17,
+    "Fecha del acto administrativo": "10/08/2013",
+    "Descripcion": "festival de verano y del rio – perla del ariari”",
+    "Fecha de inicio del evento y/o festividad": "06/01/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Puerto lleras",
+    "Nombre del evento o festividad": "festival turistico y de la cultura llanera",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 17,
+    "Fecha del acto administrativo": "10/08/2013",
+    "Descripcion": "“festival turistico y de la cultura llanera”",
+    "Fecha de inicio del evento y/o festividad": "16/06/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Puerto lleras",
+    "Nombre del evento o festividad": "actividades deportivas y recreativas en el marco de la semana santa",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "actividades deportivas y recreativas en el marco de la semana santa en el municipio de puerto lleras – meta",
+    "Fecha de inicio del evento y/o festividad": "02/04/2023",
+    "Evento activo": "no"
+  },
+  {
+    "Municipio": "Puerto rico",
+    "Nombre del evento o festividad": "festival de laguna san vicente",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 658,
+    "Fecha del acto administrativo": "27/11/2008",
+    "Descripcion": "festividad en el marco de atractivo turistico del municipio de puerto rico  la laguna de san vicente",
+    "Fecha de inicio del evento y/o festividad": "17/03/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Guamal",
+    "Nombre del evento o festividad": "festival de colonias y rio",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "festival de colonias y rio",
+    "Fecha de inicio del evento y/o festividad": "06/01/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "San juan de arama",
+    "Nombre del evento o festividad": "festival folclorico y turistico sierra de la macarena",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "decreto",
+    "Numero del acto administrativo": 27,
+    "Fecha del acto administrativo": "15/09/1991",
+    "Descripcion": "festival folclorico y turistico sierra de la macarena donde se realizan las festividades del municipio de san juan de arama -actividades culturales y deportivas-",
+    "Fecha de inicio del evento y/o festividad": "01/11/1990",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "San juan de arama",
+    "Nombre del evento o festividad": "confraternidad campesina",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 16,
+    "Fecha del acto administrativo": "09/09/2013",
+    "Descripcion": "confraternidad campesina: evento realizado para los campesinos del municipio de san juan de arama  donde exponen sus proyectos que han cosechado durante tiempo atras  como muestra de su arduo trabajo.",
+    "Fecha de inicio del evento y/o festividad": "24/06/2013",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Mapiripan",
+    "Nombre del evento o festividad": "xi festival ferias y fiestas la mapiripana de oro",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 14,
+    "Fecha del acto administrativo": "14/08/2008",
+    "Descripcion": "festival cultural  donde se realiza concurso de voz recia  copleros  grupos de danzas  pareja de baile joropo  feria artesanal indigena  mercado campesino  olimpiadas campesinas y presentacion de artistas",
+    "Fecha de inicio del evento y/o festividad": "08/12/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Puerto concordia",
+    "Nombre del evento o festividad": "16 festival folclorico y cultural la herradura",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "16 festival folclorico y cultural la herradura",
+    "Fecha de inicio del evento y/o festividad": "24/02/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Calvario",
+    "Nombre del evento o festividad": "festival hidrico cultura y del retorno",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": "1,059",
+    "Fecha del acto administrativo": "29/02/2020",
+    "Descripcion": "festival donde se rescatan las raices campesinas su cultura   se exalta la riqueza hidrica del municpio y se acogen a los calvariunos que se fueron del territorio y regresan",
+    "Fecha de inicio del evento y/o festividad": "16/02/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Calvario",
+    "Nombre del evento o festividad": "festival del renacimiento cultural y agropecuario \"monforth vive",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": "1,059",
+    "Fecha del acto administrativo": "29/02/2020",
+    "Descripcion": "en este festival se rescata la tradicio n cultural y el renacimiento de un nuevo pueblo pujante   donde tambien se  resalta el sector agropecuario de laregion mas exactamente de monforth y sus veredas",
+    "Fecha de inicio del evento y/o festividad": "17/03/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Calvario",
+    "Nombre del evento o festividad": "festival artistico deportivo y del retorno",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": "1,059",
+    "Fecha del acto administrativo": "29/02/2020",
+    "Descripcion": "como bien lo dice el festival aca se rescata la parte artistica de los propios y visitantes que legan a la poblacion de san francisco donde se exiven bailes gastronomia  tambien se realza la parte deportiva donde las familias integran estos equipos para compartir dias agradables y salir de la rutina",
+    "Fecha de inicio del evento y/o festividad": "29/12/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "San juanito",
+    "Nombre del evento o festividad": "festival agropecuario y del retorno",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "esta celebracion es un espacio que comprende manifestaciones artisticas y culturales propias del territorio san juanero  denominado \"festival agropecuario y del retorno\". este festival que se realiza anualmente durante los primeros dias del mes de enero  simboliza el patrimonio cultural inmaterial del municipio de san juanito  pues ademas de que es un espacio de reencuentro de las familias que por diversas causas se han desplazado del territorio  tambien se desarrollan manifestaciones culturales como el carranguerodromo  desfile de carrozas  concursos tradicionales campesinos y conversatorio con los abuelos  en busqueda del rescate cultural y la tradicion oral. festival que se realiza desde hace 27 años en el municipio de san juanito – meta",
+    "Fecha de inicio del evento y/o festividad": "06/01/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "San juanito",
+    "Nombre del evento o festividad": "semana cultural y deportiva",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "la semana cultural es un evento que hace parte del patrimonio cultural del municipio de san juanito  la cual se celebra desde el año de 1974 con el unico proposito de integral a la comunidad mediante la participacion de eventos culturales  deportivos y recreativos que exaltan la identidad de los “llaneros de ruana”. se llevan a cabo actividades culturales de representacion artistica como danza folclorica  canto  baile y teatro; asi como actividades deportivas entre las cuales se destacan el futbol de salon  baloncesto  voleibol y juegos tradicionales.",
+    "Fecha de inicio del evento y/o festividad": "01/10/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Restrepo",
+    "Nombre del evento o festividad": "festival y reinado nacional de la sal",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": "1,049",
+    "Fecha del acto administrativo": "08/12/2023",
+    "Descripcion": "evento que se realiza en homenaje a la sal origen del municipio  se realiza cada dos años  este año no se realiza.",
+    "Fecha de inicio del evento y/o festividad": "08/12/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Fuentedeoro",
+    "Nombre del evento o festividad": "festival folclorico  cultural  agroindustrial guayupe de oro",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 593,
+    "Fecha del acto administrativo": "07/01/2006",
+    "Descripcion": "festividades tradicionales y culturales celebradas en el municipio de fuentedeoro meta",
+    "Fecha de inicio del evento y/o festividad": "03/11/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Fuentedeoro",
+    "Nombre del evento o festividad": "festival cultural y turistico del platano y de la cultura guayupe",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ordenanza",
+    "Numero del acto administrativo": 885,
+    "Fecha del acto administrativo": "15/07/2015",
+    "Descripcion": "festival realizado en el centro poblado de puerto santander del municipio de fuentedeoro  en homenaje al trabajo platanero  la cultura llanera y y la cultura indigena guayupe.",
+    "Fecha de inicio del evento y/o festividad": "04/08/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Fuentedeoro",
+    "Nombre del evento o festividad": "festival intercolegiado guayupito de oro",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 23,
+    "Fecha del acto administrativo": "30/08/2011",
+    "Descripcion": "festival intercolegiado de la cultura llanera celebrado en la institucion educativa el progreso del municipio de fuentedeoro meta",
+    "Fecha de inicio del evento y/o festividad": "21/09/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Fuentedeoro",
+    "Nombre del evento o festividad": "feria de la mujer emprendedora",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 136,
+    "Fecha del acto administrativo": "31/05/2022",
+    "Descripcion": "feria de la mujer emprendedora en el marco de la celebracion del dia internacional de la mujer  donde se impulsan los diferentes emprendimientos empresariales de mujeres de nuestro municipio",
+    "Fecha de inicio del evento y/o festividad": "05/03/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Puerto gaitan",
+    "Nombre del evento o festividad": "festival internacional de la cachama",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 4,
+    "Fecha del acto administrativo": "28/02/2017",
+    "Descripcion": "festival que incluye actividades artisticas propias del llano  -concurso de musica y danza- activiades deportivas y tradicionales -pesca-.",
+    "Fecha de inicio del evento y/o festividad": "19/05/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Vistahermosa",
+    "Nombre del evento o festividad": "festival del renacimiento llanero para el desarrollo cultural y productivo de la region de la macarena.",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 8,
+    "Fecha del acto administrativo": "17/11/2022",
+    "Descripcion": "el festival del renacimiento llanero \npara el desarrollo cultural y productivo de la region de la macarena",
+    "Fecha de inicio del evento y/o festividad": "05/10/2023",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Vistahermosa",
+    "Nombre del evento o festividad": "feestival renacimiento llanero para el desarrollo cultural y productivo de la region de la macarena",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 8,
+    "Fecha del acto administrativo": "17/11/2022",
+    "Descripcion": "festividades para resaltar la cultura y el desarrollo del municipio",
+    "Fecha de inicio del evento y/o festividad": "01/12/2022",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Barranquilla",
+    "Nombre del evento o festividad": "Carnaval de Barranquilla",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ley",
+    "Numero del acto administrativo": 706,
+    "Fecha del acto administrativo": "27/11/2002",
+    "Descripcion": "Una de las fiestas folclóricas y culturales más grandes del país. Patrimonio Oral e Inmaterial de la Humanidad.",
+    "Fecha de inicio del evento y/o festividad": "18/02/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Medellín",
+    "Nombre del evento o festividad": "Feria de las Flores",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "decreto",
+    "Numero del acto administrativo": "0156",
+    "Fecha del acto administrativo": "10/05/1957",
+    "Descripcion": "Fiesta cultural emblemática de Medellín, destacada por el Desfile de Silleteros.",
+    "Fecha de inicio del evento y/o festividad": "02/08/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Pasto",
+    "Nombre del evento o festividad": "Carnaval de Negros y Blancos",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "ley",
+    "Numero del acto administrativo": 706,
+    "Fecha del acto administrativo": "30/12/2002",
+    "Descripcion": "Manifestación cultural reconocida por la UNESCO como Patrimonio Inmaterial.",
+    "Fecha de inicio del evento y/o festividad": "02/01/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Manizales",
+    "Nombre del evento o festividad": "Feria de Manizales",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "decreto",
+    "Numero del acto administrativo": 500,
+    "Fecha del acto administrativo": "26/12/1954",
+    "Descripcion": "Feria tradicional con eventos taurinos, desfiles, gastronomía y actividades culturales.",
+    "Fecha de inicio del evento y/o festividad": "06/01/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Cali",
+    "Nombre del evento o festividad": "Feria de Cali",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": "013",
+    "Fecha del acto administrativo": "10/12/1961",
+    "Descripcion": "Fiesta de fin de año conocida por conciertos, salsa y eventos deportivos.",
+    "Fecha de inicio del evento y/o festividad": "25/12/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Tunja",
+    "Nombre del evento o festividad": "Festival Internacional de la Cultura",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "decreto",
+    "Numero del acto administrativo": 107,
+    "Fecha del acto administrativo": "15/07/1973",
+    "Descripcion": "Evento que reúne teatro, danza, música clásica, folclor y exposiciones artísticas.",
+    "Fecha de inicio del evento y/o festividad": "05/09/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "San Andrés",
+    "Nombre del evento o festividad": "Green Moon Festival",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "Festival de música y cultura afrocaribeña que celebra la herencia raizal.",
+    "Fecha de inicio del evento y/o festividad": "15/06/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Ipiales",
+    "Nombre del evento o festividad": "Fiestas del Sol",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "Fiesta indígena ancestral con rituales, danzas y eventos culturales.",
+    "Fecha del evento y/o festividad": "21/06/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Leticia",
+    "Nombre del evento o festividad": "Festival de la Confraternidad Amazónica",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "acuerdo",
+    "Numero del acto administrativo": 12,
+    "Fecha del acto administrativo": "14/05/1985",
+    "Descripcion": "Celebración trinacional entre Colombia, Brasil y Perú que promueve la unión cultural de la Amazonía.",
+    "Fecha de inicio del evento y/o festividad": "12/07/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Bogotá",
+    "Nombre del evento o festividad": "Festival Rock al Parque",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "decreto",
+    "Numero del acto administrativo": 741,
+    "Fecha del acto administrativo": "02/10/1995",
+    "Descripcion": "El festival gratuito de rock más grande de América Latina.",
+    "Fecha de inicio del evento y/o festividad": "10/11/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Quibdó",
+    "Nombre del evento o festividad": "Fiestas de San Pacho",
+    "tiene acto administrativo": "si",
+    "Tipo de acto administrativo": "resolución",
+    "Numero del acto administrativo": "0012",
+    "Fecha del acto administrativo": "03/03/2012",
+    "Descripcion": "Patrimonio Cultural Inmaterial de la Humanidad. Celebración religiosa y cultural con desfiles, procesiones, danzas y coloridas comparsas.",
+    "Fecha de inicio del evento y/o festividad": "20/09/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Istmina",
+    "Nombre del evento o festividad": "Festival del Bocachico",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "Celebración tradicional en honor al bocachico, con gastronomía, música y actividades fluviales.",
+    "Fecha de inicio del evento y/o festividad": "15/07/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Bahía Solano",
+    "Nombre del evento o festividad": "Fiesta de la Virgen del Carmen",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "Celebración religiosa y marítima donde los pescadores y habitantes rinden homenaje a la Virgen del Carmen.",
+    "Fecha de inicio del evento y/o festividad": "16/07/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Nuquí",
+    "Nombre del evento o festividad": "Festival de la Migración de Ballenas",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "Fiesta ecológica y turística que celebra la llegada de las ballenas jorobadas al Pacífico colombiano.",
+    "Fecha del evento y/o festividad": "01/07/2024",
+    "Evento activo": "si"
+  },
+  {
+    "Municipio": "Condoto",
+    "Nombre del evento o festividad": "Fiesta del Oro",
+    "tiene acto administrativo": "no",
+    "Tipo de acto administrativo": "",
+    "Numero del acto administrativo": "",
+    "Fecha del acto administrativo": "",
+    "Descripcion": "Festival cultural que destaca la tradición minera, con eventos folclóricos, gastronomía y muestras artesanales.",
+    "Fecha del inicio del evento y/o festividad": "10/08/2024",
+    "Evento activo": "si"
+  }
+]
+
+
+            // ... (asumo que aquí hay un array de objetos llamado 'datos')
+      
+ const conteoSubcategorias = {};
+     
+        datos.forEach(item => {
+            const sub = item["Municipio"];
+
+           
+            if (!sub) return; // por si viene vacío
+
+            if (!conteoSubcategorias[sub]) {
+                conteoSubcategorias[sub] = 0;
+            }
+            conteoSubcategorias[sub]++;
+        });
+
+       
+        const etiquetas = Object.keys(conteoSubcategorias);   // nombres de subcategorías
+        const valores = Object.values(conteoSubcategorias);
+   
+        console.log(etiquetas)
+    new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels: etiquetas,
+            datasets: [{
+              label: 'Número de fiestas por municipio',
+              data: valores,
+              borderWidth: 1
+            }]
+          },
+          options: {
+            scales: {
+             y: {
+                beginAtZero: true,
+                title: {
+                  display: true,
+                  text: 'Frecuencia'
+                }
+              },
+              x: {
+                title: {
+                  display: true,
+                  text: 'Subcategoría'
+                }
+              }
+            }
+          }
+        });
+        
+    </script>
+  </section>
+
+  <footer>
+    <p>Colombia en Fiesta</p>
+  </footer>
+
+</body>
+</html>

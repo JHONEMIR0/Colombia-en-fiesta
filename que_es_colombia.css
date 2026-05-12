@@ -1,0 +1,120 @@
+body {
+  font-family: "TASA Orbiter", sans-serif;
+  margin: 0;
+  background-color: #FFF8E7;
+}
+
+main {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #D62828;
+  margin-bottom: 20px;
+  font-size: 2.5em;
+}
+
+p.intro {
+  font-size: 1.2em;
+  color: #333;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+}
+
+.contenedor-lugares {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.lugar {
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lugar:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.lugar img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.info-lugar {
+  padding: 20px;
+}
+
+.info-lugar h3 {
+  color: #0033A0;
+  margin-bottom: 10px;
+  font-size: 1.3em;
+}
+
+.info-lugar p {
+  color: #555;
+  font-size: 0.95em;
+  line-height: 1.4em;
+}
+
+footer {
+  margin-top: 60px;
+  text-align: center;
+  padding: 15px;
+  background-color: #0033A0;
+  color: white;
+}
+
+
+.seccion-info {
+  display: flex;
+  height: 100vh;      
+  margin-top: 80px;   
+}
+
+
+.izquierda {
+  width: 50%;
+  padding: 80px 0 80px 20px;  
+  background-color: #FFF8E7;  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+.derecha {
+  width: 50%;  
+  background-image: url("fondo.jpg");  
+  background-size: cover;              
+  background-position: center;         
+  background-repeat: no-repeat;
+  height: 100%;                        
+}
+
+
+
+.izquierda h1 {
+  color: #003366;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+#parrafo {
+  white-space: pre-line;
+  font-size: 1.2em;
+  color: #333;
+  line-height: 1.5em;
+  max-width: 90%;
+  text-align: left;
+}

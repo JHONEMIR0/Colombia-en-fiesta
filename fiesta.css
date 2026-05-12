@@ -1,0 +1,56 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.contenido-fiesta {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.encabezado {
+  text-align: center;
+}
+
+.encabezado img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+#bloq {
+  margin-top: 20px;
+  display: grid;
+  gap: 15px;
+}
+
+.bloque {
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.bloque h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.bloque ul {
+  padding-left: 18px;
+}
+
+.bloque li {
+  margin-bottom: 5px;
+}
+
+@media (min-width: 700px) {
+  #bloq {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
