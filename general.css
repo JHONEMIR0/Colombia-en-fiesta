@@ -67,6 +67,27 @@ nav {
         border-radius: 5px;
     }
 }
+
+/* 4. Ajuste para la Portada (Sección de abajo en tu imagen) */
+#portada {
+    position: relative;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.contenido-portada h1 {
+    font-size: 2.5rem;
+}
+
+@media (max-width: 480px) {
+    .contenido-portada h1 {
+        font-size: 1.8rem; /* Texto más pequeño en pantallas mini */
+    }
+}
+
 body {
   margin: 0;
   font-family: "TASA Orbiter", sans-serif;
