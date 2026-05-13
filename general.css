@@ -1,4 +1,72 @@
+/* 1. Estilos Base para el NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: #333; /* O el color que prefieras */
+    color: white;
+    flex-wrap: wrap; /* Permite que los elementos bajen si no caben */
+}
 
+#seccion-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#seccion-logo img {
+    height: 50px; /* Ajusta según tu logo */
+}
+
+/* 2. Estilos para la lista de botones */
+#seccion-navegacion ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+#seccion-navegacion ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#seccion-navegacion ul li a:hover {
+    color: #ffcc00; /* Color de realce colombiano */
+}
+
+/* 3. MEDIA QUERY: Para que se vea bien en celulares */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column; /* Pone el logo arriba y el menú abajo */
+        text-align: center;
+    }
+
+    #seccion-navegacion {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    #seccion-navegacion ul {
+        flex-direction: column; /* Los botones se ponen uno debajo de otro */
+        gap: 10px;
+    }
+
+    #seccion-navegacion ul li {
+        width: 100%;
+    }
+
+    #seccion-navegacion ul li a {
+        display: block;
+        padding: 10px;
+        background-color: #444; /* Fondo para que parezcan botones reales */
+        border-radius: 5px;
+    }
+}
 body {
   margin: 0;
   font-family: "TASA Orbiter", sans-serif;
